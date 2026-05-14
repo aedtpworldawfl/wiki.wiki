@@ -1,0 +1,1 @@
+© AEDTP WORLD — All rights reserved under the AEDTP WORLD FREE LICENSE (AWFL)
